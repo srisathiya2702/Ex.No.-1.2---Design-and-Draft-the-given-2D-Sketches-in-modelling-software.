@@ -1,5 +1,5 @@
 # Ex.No.-1.2-Design and Draft the given 2D Sketches in modelling software.
-
+# Date:07.10.2026
 ## AIM
  To sketch the given drawing with dimensions using fusion 360 tool.
  
@@ -10,33 +10,44 @@
  4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
  
  ## PROCEDURE
- 1.	Open new file and then select sketch icon.
- 2.	Select the plane for sketching. 
- 3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232594-2187c1c1-4e85-437f-99f7-263bb1a3e968.png)
- 4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232771-48e6582d-4410-430a-a9d4-70e400255580.png)
- 
- 5.	Use inspect feature to measure the dimensions of sketch.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232845-1608e574-732c-44b2-9921-39e920b70e2e.png)
- 
- 6.	After finishing the sketch use finish sketch option to finalize the sketch.
- ![image](https://user-images.githubusercontent.com/113594316/198232907-8275f39c-9031-4cf4-b0c4-8eb568e477ab.png)
- 7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232997-7172a35b-79a2-45e4-88a3-5e741b4d90ce.png)
- 
- ![image](https://user-images.githubusercontent.com/113594316/198233011-28615257-fc2b-4c81-852a-49722c948e07.png)
- 
- 
+1. Launch Autodesk Fusion 360 and create a new design file. 
+2. Click on the Create Sketch option and choose a suitable plane for drawing the given 
+2D sketch.
+
+<img width="327" height="367" alt="bracket 2 drawing create " src="https://github.com/user-attachments/assets/51afc709-a914-4585-8b33-8ee7e531a454" />
+
+3. Select the appropriate sketch tools, such as Line, Circle, Arc, Rectangle and 
+Polygon, to construct the required geometric shapes.
+
+<img width="422" height="572" alt="bracket drawing 2 circle" src="https://github.com/user-attachments/assets/eb26eab3-cbad-4905-876c-0cb5b1b798d8" />
+
+4. Apply the necessary dimensions and constraints to maintain the correct size and 
+position of the sketch. 
+5. Use editing commands such as Trim, Mirror, Move and other modifying tools to refine 
+the drawing and remove unwanted portions.
+
+<img width="207" height="397" alt="bracket 2 drawing trim" src="https://github.com/user-attachments/assets/fd7ff9c4-6e18-44b7-bc78-bcb9db1958af" />
+
+6. Check the measurements using the Inspect tool and make the required corrections to 
+match the given dimensions. 
+7. Click Finish Sketch to complete the 2D drawing.
+   
+<img width="162" height="117" alt="Screenshot 2026-11-08 134759" src="https://github.com/user-attachments/assets/063e2344-64b7-4080-9f0b-3a7a67827103" />
+
+8. Open the Drawing workspace and select the appropriate drawing settings to prepare 
+the sketch for drafting. 
+9. Choose the ISO standard and arrange the drawing appropriately on the drawing 
+sheet. 
+10. Verify the completed drawing, save the design file and ensure that the sketch 
+matches the given reference. 
+
  ## SKETCH
  ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
 
  ## OUTPUT
  
+ <img width="1098" height="755" alt="Screenshot 2026-10-15 220205" src="https://github.com/user-attachments/assets/0d4b8129-f8a8-4345-b47e-ab80602375a6" />
  
  ## RESULT
- Thus the given sketch is drawn and drafted using fusion 360 tool.
+Thus, the given 2D sketch was successfully designed and drafted with the required 
+dimensions using Autodesk Fusion 360 software.
